@@ -1,0 +1,54 @@
+﻿# pubspec.yaml
+
+name: enterprise_ai_platform
+description: Enterprise-grade AI platform with modern Flutter frontend
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Routing
+  go_router: ^14.2.7
+
+  # File picker for attachment upload functionality
+  file_picker: ^8.1.2
+
+  # URL launcher for clickable emails, phones, and links in contact modal
+  url_launcher: ^6.3.0
+
+  # State management (optional - kept if used elsewhere in the app)
+  flutter_riverpod: ^2.5.1
+
+  # HTTP client (optional - kept if used for API calls)
+  dio: ^5.5.0
+
+  # Secure storage (optional - kept if used for auth)
+  flutter_secure_storage: ^9.2.2
+
+  # UI animations (optional - kept if used)
+  flutter_animate: ^4.5.0
+
+  # Video player (kept for possible background video usage)
+  video_player: ^2.8.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/videos/
+    - assets/videos/cybog.mp4      # Background video if needed
+    - assets/images/cybog.jpeg     # Main hero image
